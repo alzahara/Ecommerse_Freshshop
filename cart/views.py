@@ -97,7 +97,7 @@ class CheckOut(View):
 
                 if o.payment_method=="online":
                     # rezopay client connection
-                    client=razorpay.Client(auth=('rzp_test_RJOTa18jmnSyYc','jC1EgRTw7Na85oUrC2yvNESQ'))
+                    client=razorpay.Client(auth=('rzp_test_RyI9uFaX51Pn1C','quOqzU9SnPO97NnOm73EvP4T'))
                     #replace order
                     response_payment=client.order.create(dict(amount=total*100,currency='INR'))
                     print(response_payment)
